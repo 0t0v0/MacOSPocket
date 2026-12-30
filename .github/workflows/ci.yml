@@ -1,0 +1,43 @@
+name: CI
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  pocket-core-linux:
+    name: PocketCore Unit & Real VNC Integration (Linux)
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: swift-actions/setup-swift@v2
+        with:
+          swift-version: "6.0.3"
+      - name: Install real VNC servers for integration testing
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq xvfb x11vnc tigervnc-standalone-server tigervnc-tools xterm xclip x11-utils zlib1g-dev
+      - name: Run unit tests
+        working-directory: PocketCore
+        run: swift test
+      - name: Run end-to-end integration tests against TigerVNC and x11vnc
+        working-directory: PocketCore
+        run: bash scripts/integration_test.sh
+
+  ios-app-build:
+    name: Build iOS App & Unsigned IPA (macOS)
+    runs-on: macos-15
+    steps:
+      - uses: actions/checkout@v4
+      - name: Run PocketCore tests on macOS
+        working-directory: PocketCore
+        run: swift test
+      - name: Install XcodeGen
+        run: brew install xcodegen
+      - name: Generate Xcode project and build unsigned iOS IPA
+        run: UNSIGNED=1 bash scripts/build_ipa.sh
+      - name: Upload unsigned IPA artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: MacOSPocket-unsigned-ipa
+          path: build/MacOSPocket-unsigned.ipa

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <!--
+        Standard developer-signed builds work out of the box with no restricted entitlements.
+        To enable broadcast Wake-on-LAN (255.255.255.255), request the Multicast Networking
+        entitlement from Apple Developer Portal and uncomment the key below:
+        <key>com.apple.developer.networking.multicast</key>
+        <true/>
+    -->
+</dict>
+</plist>

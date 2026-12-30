@@ -1,0 +1,9 @@
+.DS_Store
+PocketCore/.build/
+PocketCore/.swiftpm/
+build/
+DerivedData/
+*.xcarchive
+*.ipa
+*.xcuserstate
+xcuserdata/

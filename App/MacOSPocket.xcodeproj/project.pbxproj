@@ -1,0 +1,357 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		7BD24580987E4C219B60C0AD /* MacOSPocketApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4FF08CF1D04A6DC096DA2EEE /* MacOSPocketApp.swift */; };
+		50178EA0A8028BCC85EAEDB7 /* BootManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = E5B6C0966CE0B959F10B11EA /* BootManager.swift */; };
+		F73D533F0B2B4F75AB3F9D3E /* MacProfile.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4367F1603EC4CB7B77201FCA /* MacProfile.swift */; };
+		5A30977453C0815DB2136FDF /* NetworkManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = FC9529F626961D74C8BE0112 /* NetworkManager.swift */; };
+		C4E052B017F697B3114C4AEF /* PerformanceMonitor.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0E6475D56C3A064C303DC34E /* PerformanceMonitor.swift */; };
+		74E60DED564F8AADB650DBD8 /* RemoteSession.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0DFA17D20A87027792519DA3 /* RemoteSession.swift */; };
+		2686380469FE54E18A28520E /* StorageManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = E084F5373F076BFEEC91436C /* StorageManager.swift */; };
+		54AAF63F1FF8B21986BFD2AD /* DesktopEnvironment.swift in Sources */ = {isa = PBXBuildFile; fileRef = 064ACD7100B7B32DB4C63E98 /* DesktopEnvironment.swift */; };
+		4CC301E4B12DFEF61307599A /* DisplayRenderer.swift in Sources */ = {isa = PBXBuildFile; fileRef = A5E5F36ED93BB035F6D0382C /* DisplayRenderer.swift */; };
+		16727392AA64EDDB5C5CA40F /* RemoteDisplayView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 64C4A065E207E18ADB772B28 /* RemoteDisplayView.swift */; };
+		7DC61DC7D229F4A863FA1C31 /* PocketFileManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = DFF5AF9C1DD9E2B072EF4B63 /* PocketFileManager.swift */; };
+		934935F45CA26D495ABBAD83 /* ExternalMouseController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 00E2DCB0D368B9FD4D258FBE /* ExternalMouseController.swift */; };
+		7E80F57A12DA02E55B762F75 /* InputManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 959FF13396B922FAC2F71625 /* InputManager.swift */; };
+		90353FEFA015A9762B653DDA /* KeyboardAccessoryBar.swift in Sources */ = {isa = PBXBuildFile; fileRef = A315FDD5125CEDFC9C912FD5 /* KeyboardAccessoryBar.swift */; };
+		9178A77B9633B1699703BAE5 /* FileTransferSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = D44F1D3726A5858779DFFAFE /* FileTransferSheet.swift */; };
+		E3C2D94598814212D02FFF27 /* HostListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8A80B396B222F9F79AFE5972 /* HostListView.swift */; };
+		F1A7B304550249A0C6234EA2 /* ProfileEditorView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 914608149486C7CD7BADF44C /* ProfileEditorView.swift */; };
+		240C40A63B9F1BB6B1B6BB81 /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F8D0ED11F295F02FAA042E60 /* SettingsView.swift */; };
+		BCDEA934D2501353B4C4CE9F /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 6C36FFE920F24CEDB7CFDBFC /* Assets.xcassets */; };
+		56FBA1E1BCC6B9AEED2C8E93 /* PocketCore in Frameworks */ = {isa = PBXBuildFile; productRef = 6CBC925C8885ABCFEA717FEC /* PocketCore */; };
+		CB178EBD8CBD72E75C56951C /* Metal.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 401B1A73175242E49A4967FD /* Metal.framework */; };
+		0F9F22457CD8EB76EA5D22C4 /* MetalKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 5DBE91D9E0C142DEDEEBAF4F /* MetalKit.framework */; };
+		7A6E500F4E05EC6B37C61855 /* Network.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 9318032A8F9ED425532BBC18 /* Network.framework */; };
+		5154492EA21F0A74A842120B /* GameController.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 87242E5295E4ADEF5890ACC6 /* GameController.framework */; };
+		6ED00212BCC0F1F155801E36 /* Security.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 22D6757D5786A9C93C051763 /* Security.framework */; };
+		D249EE69359AE30916D7C72A /* UniformTypeIdentifiers.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = ADAE11A2DC943528D369B8E5 /* UniformTypeIdentifiers.framework */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		17CA7BF9EA16AFC1E0571CF6 /* MacOSPocket.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = MacOSPocket.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		4FF08CF1D04A6DC096DA2EEE /* MacOSPocketApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "MacOSPocketApp.swift"; path = "MacOSPocket/App/MacOSPocketApp.swift"; sourceTree = "<group>"; };
+		E5B6C0966CE0B959F10B11EA /* BootManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "BootManager.swift"; path = "MacOSPocket/Core/BootManager.swift"; sourceTree = "<group>"; };
+		4367F1603EC4CB7B77201FCA /* MacProfile.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "MacProfile.swift"; path = "MacOSPocket/Core/MacProfile.swift"; sourceTree = "<group>"; };
+		FC9529F626961D74C8BE0112 /* NetworkManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "NetworkManager.swift"; path = "MacOSPocket/Core/NetworkManager.swift"; sourceTree = "<group>"; };
+		0E6475D56C3A064C303DC34E /* PerformanceMonitor.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "PerformanceMonitor.swift"; path = "MacOSPocket/Core/PerformanceMonitor.swift"; sourceTree = "<group>"; };
+		0DFA17D20A87027792519DA3 /* RemoteSession.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "RemoteSession.swift"; path = "MacOSPocket/Core/RemoteSession.swift"; sourceTree = "<group>"; };
+		E084F5373F076BFEEC91436C /* StorageManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "StorageManager.swift"; path = "MacOSPocket/Core/StorageManager.swift"; sourceTree = "<group>"; };
+		064ACD7100B7B32DB4C63E98 /* DesktopEnvironment.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "DesktopEnvironment.swift"; path = "MacOSPocket/Desktop/DesktopEnvironment.swift"; sourceTree = "<group>"; };
+		A5E5F36ED93BB035F6D0382C /* DisplayRenderer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "DisplayRenderer.swift"; path = "MacOSPocket/Display/DisplayRenderer.swift"; sourceTree = "<group>"; };
+		64C4A065E207E18ADB772B28 /* RemoteDisplayView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "RemoteDisplayView.swift"; path = "MacOSPocket/Display/RemoteDisplayView.swift"; sourceTree = "<group>"; };
+		DFF5AF9C1DD9E2B072EF4B63 /* PocketFileManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "PocketFileManager.swift"; path = "MacOSPocket/Files/PocketFileManager.swift"; sourceTree = "<group>"; };
+		00E2DCB0D368B9FD4D258FBE /* ExternalMouseController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "ExternalMouseController.swift"; path = "MacOSPocket/Input/ExternalMouseController.swift"; sourceTree = "<group>"; };
+		959FF13396B922FAC2F71625 /* InputManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "InputManager.swift"; path = "MacOSPocket/Input/InputManager.swift"; sourceTree = "<group>"; };
+		A315FDD5125CEDFC9C912FD5 /* KeyboardAccessoryBar.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "KeyboardAccessoryBar.swift"; path = "MacOSPocket/Input/KeyboardAccessoryBar.swift"; sourceTree = "<group>"; };
+		D44F1D3726A5858779DFFAFE /* FileTransferSheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "FileTransferSheet.swift"; path = "MacOSPocket/UI/FileTransferSheet.swift"; sourceTree = "<group>"; };
+		8A80B396B222F9F79AFE5972 /* HostListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "HostListView.swift"; path = "MacOSPocket/UI/HostListView.swift"; sourceTree = "<group>"; };
+		914608149486C7CD7BADF44C /* ProfileEditorView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "ProfileEditorView.swift"; path = "MacOSPocket/UI/ProfileEditorView.swift"; sourceTree = "<group>"; };
+		F8D0ED11F295F02FAA042E60 /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "SettingsView.swift"; path = "MacOSPocket/UI/SettingsView.swift"; sourceTree = "<group>"; };
+		6C36FFE920F24CEDB7CFDBFC /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; name = Assets.xcassets; path = "MacOSPocket/Resources/Assets.xcassets"; sourceTree = "<group>"; };
+		68E77A9D7BC78A97D4F4E27B /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; name = Info.plist; path = "MacOSPocket/Resources/Info.plist"; sourceTree = "<group>"; };
+		C0BFA2348C1FF230E692BD19 /* MacOSPocket.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; name = MacOSPocket.entitlements; path = "MacOSPocket/Resources/MacOSPocket.entitlements"; sourceTree = "<group>"; };
+		401B1A73175242E49A4967FD /* Metal.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Metal.framework; path = System/Library/Frameworks/Metal.framework; sourceTree = SDKROOT; };
+		5DBE91D9E0C142DEDEEBAF4F /* MetalKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = MetalKit.framework; path = System/Library/Frameworks/MetalKit.framework; sourceTree = SDKROOT; };
+		9318032A8F9ED425532BBC18 /* Network.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Network.framework; path = System/Library/Frameworks/Network.framework; sourceTree = SDKROOT; };
+		87242E5295E4ADEF5890ACC6 /* GameController.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = GameController.framework; path = System/Library/Frameworks/GameController.framework; sourceTree = SDKROOT; };
+		22D6757D5786A9C93C051763 /* Security.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Security.framework; path = System/Library/Frameworks/Security.framework; sourceTree = SDKROOT; };
+		ADAE11A2DC943528D369B8E5 /* UniformTypeIdentifiers.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = UniformTypeIdentifiers.framework; path = System/Library/Frameworks/UniformTypeIdentifiers.framework; sourceTree = SDKROOT; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		CA8003021206097066E984FF /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				56FBA1E1BCC6B9AEED2C8E93 /* PocketCore in Frameworks */,
+				CB178EBD8CBD72E75C56951C /* Metal.framework in Frameworks */,
+				0F9F22457CD8EB76EA5D22C4 /* MetalKit.framework in Frameworks */,
+				7A6E500F4E05EC6B37C61855 /* Network.framework in Frameworks */,
+				5154492EA21F0A74A842120B /* GameController.framework in Frameworks */,
+				6ED00212BCC0F1F155801E36 /* Security.framework in Frameworks */,
+				D249EE69359AE30916D7C72A /* UniformTypeIdentifiers.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		ADCF10F76EBF2A74473E9DC4 = {
+			isa = PBXGroup;
+			children = (
+				9A8D8E613A77A461481A7EF9 /* MacOSPocket */,
+				2D17C89EB2C5B87E8B0EC3B6 /* Frameworks */,
+				5151B46607EBC8890D8DFCC2 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		9A8D8E613A77A461481A7EF9 /* MacOSPocket */ = {
+			isa = PBXGroup;
+			children = (
+				4FF08CF1D04A6DC096DA2EEE /* MacOSPocketApp.swift */,
+				E5B6C0966CE0B959F10B11EA /* BootManager.swift */,
+				4367F1603EC4CB7B77201FCA /* MacProfile.swift */,
+				FC9529F626961D74C8BE0112 /* NetworkManager.swift */,
+				0E6475D56C3A064C303DC34E /* PerformanceMonitor.swift */,
+				0DFA17D20A87027792519DA3 /* RemoteSession.swift */,
+				E084F5373F076BFEEC91436C /* StorageManager.swift */,
+				064ACD7100B7B32DB4C63E98 /* DesktopEnvironment.swift */,
+				A5E5F36ED93BB035F6D0382C /* DisplayRenderer.swift */,
+				64C4A065E207E18ADB772B28 /* RemoteDisplayView.swift */,
+				DFF5AF9C1DD9E2B072EF4B63 /* PocketFileManager.swift */,
+				00E2DCB0D368B9FD4D258FBE /* ExternalMouseController.swift */,
+				959FF13396B922FAC2F71625 /* InputManager.swift */,
+				A315FDD5125CEDFC9C912FD5 /* KeyboardAccessoryBar.swift */,
+				D44F1D3726A5858779DFFAFE /* FileTransferSheet.swift */,
+				8A80B396B222F9F79AFE5972 /* HostListView.swift */,
+				914608149486C7CD7BADF44C /* ProfileEditorView.swift */,
+				F8D0ED11F295F02FAA042E60 /* SettingsView.swift */,
+				6C36FFE920F24CEDB7CFDBFC /* Assets.xcassets */,
+				68E77A9D7BC78A97D4F4E27B /* Info.plist */,
+				C0BFA2348C1FF230E692BD19 /* MacOSPocket.entitlements */,
+			);
+			name = MacOSPocket;
+			sourceTree = "<group>";
+		};
+		2D17C89EB2C5B87E8B0EC3B6 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				401B1A73175242E49A4967FD /* Metal.framework */,
+				5DBE91D9E0C142DEDEEBAF4F /* MetalKit.framework */,
+				9318032A8F9ED425532BBC18 /* Network.framework */,
+				87242E5295E4ADEF5890ACC6 /* GameController.framework */,
+				22D6757D5786A9C93C051763 /* Security.framework */,
+				ADAE11A2DC943528D369B8E5 /* UniformTypeIdentifiers.framework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		5151B46607EBC8890D8DFCC2 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				17CA7BF9EA16AFC1E0571CF6 /* MacOSPocket.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		934B0A9190139B274464551A /* MacOSPocket */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = D28A2B497FA98060CD1B56AC /* Build configuration list for PBXNativeTarget "MacOSPocket" */;
+			buildPhases = (
+				28BE49E1E42D704C38EEA420 /* Sources */,
+				CA8003021206097066E984FF /* Frameworks */,
+				E26E44B743A848DED8844ED9 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = MacOSPocket;
+			packageProductDependencies = (
+				6CBC925C8885ABCFEA717FEC /* PocketCore */,
+			);
+			productName = MacOSPocket;
+			productReference = 17CA7BF9EA16AFC1E0571CF6 /* MacOSPocket.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		FCA09095BB912C9855EAC9C5 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1540;
+				LastUpgradeCheck = 1540;
+			};
+			buildConfigurationList = 3D29D9F3A882C4202964FB56 /* Build configuration list for PBXProject "MacOSPocket" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = ADCF10F76EBF2A74473E9DC4;
+			packageReferences = (
+				2C9C307774DF969DA6BD9C7D /* XCLocalSwiftPackageReference "../PocketCore" */,
+			);
+			productRefGroup = 5151B46607EBC8890D8DFCC2 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				934B0A9190139B274464551A /* MacOSPocket */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		E26E44B743A848DED8844ED9 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				BCDEA934D2501353B4C4CE9F /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		28BE49E1E42D704C38EEA420 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				7BD24580987E4C219B60C0AD /* MacOSPocketApp.swift in Sources */,
+				50178EA0A8028BCC85EAEDB7 /* BootManager.swift in Sources */,
+				F73D533F0B2B4F75AB3F9D3E /* MacProfile.swift in Sources */,
+				5A30977453C0815DB2136FDF /* NetworkManager.swift in Sources */,
+				C4E052B017F697B3114C4AEF /* PerformanceMonitor.swift in Sources */,
+				74E60DED564F8AADB650DBD8 /* RemoteSession.swift in Sources */,
+				2686380469FE54E18A28520E /* StorageManager.swift in Sources */,
+				54AAF63F1FF8B21986BFD2AD /* DesktopEnvironment.swift in Sources */,
+				4CC301E4B12DFEF61307599A /* DisplayRenderer.swift in Sources */,
+				16727392AA64EDDB5C5CA40F /* RemoteDisplayView.swift in Sources */,
+				7DC61DC7D229F4A863FA1C31 /* PocketFileManager.swift in Sources */,
+				934935F45CA26D495ABBAD83 /* ExternalMouseController.swift in Sources */,
+				7E80F57A12DA02E55B762F75 /* InputManager.swift in Sources */,
+				90353FEFA015A9762B653DDA /* KeyboardAccessoryBar.swift in Sources */,
+				9178A77B9633B1699703BAE5 /* FileTransferSheet.swift in Sources */,
+				E3C2D94598814212D02FFF27 /* HostListView.swift in Sources */,
+				F1A7B304550249A0C6234EA2 /* ProfileEditorView.swift in Sources */,
+				240C40A63B9F1BB6B1B6BB81 /* SettingsView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		855D4B0C75ECD556474FD8F5 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.9;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_TESTABILITY = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				ONLY_ACTIVE_ARCH = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		4E74312DBBD620AE1CB5D771 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.9;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		112DB64EE5DD2663C7F9CA6C /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = MacOSPocket/Resources/MacOSPocket.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				INFOPLIST_FILE = MacOSPocket/Resources/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.macospocket.app;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+			};
+			name = Debug;
+		};
+		1DD7FB0A527F4C0E67C68D57 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = MacOSPocket/Resources/MacOSPocket.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				INFOPLIST_FILE = MacOSPocket/Resources/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.macospocket.app;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		3D29D9F3A882C4202964FB56 /* Build configuration list for PBXProject "MacOSPocket" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				855D4B0C75ECD556474FD8F5 /* Debug */,
+				4E74312DBBD620AE1CB5D771 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		D28A2B497FA98060CD1B56AC /* Build configuration list for PBXNativeTarget "MacOSPocket" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				112DB64EE5DD2663C7F9CA6C /* Debug */,
+				1DD7FB0A527F4C0E67C68D57 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCLocalSwiftPackageReference section */
+		2C9C307774DF969DA6BD9C7D /* XCLocalSwiftPackageReference "../PocketCore" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = ../PocketCore;
+		};
+/* End XCLocalSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		6CBC925C8885ABCFEA717FEC /* PocketCore */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 2C9C307774DF969DA6BD9C7D /* XCLocalSwiftPackageReference "../PocketCore" */;
+			productName = PocketCore;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = FCA09095BB912C9855EAC9C5 /* Project object */;
+}
